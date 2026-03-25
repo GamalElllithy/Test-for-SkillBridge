@@ -1,0 +1,287 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Skill Bridge | Student Dashboard</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800;900&family=Cormorant+Garamond:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="student-dashboard.css">
+</head>
+<body>
+  <header class="student-topbar" id="studentTopbar">
+    <div class="topbar-shell">
+      <a class="brand" href="student-dashboard.html">
+        <span class="brand-mark">SB</span>
+        <span class="brand-copy">
+          <strong>Skill Bridge</strong>
+          <small>Student Dashboard</small>
+        </span>
+      </a>
+
+      <button class="menu-toggle" type="button" data-menu-toggle aria-label="فتح القائمة">☰</button>
+
+      <nav class="topbar-links">
+        <a class="active" href="student-dashboard.html">Dashboard</a>
+        <a href="learning-path.html">Learning</a>
+        <a href="smart-jobs.html">Jobs</a>
+        <a href="candidate-passport.html">Passport</a>
+      </nav>
+
+      <div class="topbar-actions">
+        <button class="icon-btn has-badge" id="studentNotificationsTrigger" type="button" data-dropdown-trigger="notificationsDropdown" data-badge="0" aria-label="الإشعارات">🔔</button>
+        <div class="dropdown-panel" id="notificationsDropdown">
+          <strong>آخر التحديثات</strong>
+          <div class="dropdown-notifications" id="studentNotificationsList"></div>
+        </div>
+
+        <button class="profile-btn" type="button" data-dropdown-trigger="profileDropdown">
+          <span class="avatar-sm" id="topbarAvatar">GA</span>
+          <span id="topbarName">جمال</span>
+        </button>
+        <div class="dropdown-panel" id="profileDropdown">
+          <strong>حسابي</strong>
+          <a href="talent-dna.html">Talent DNA</a>
+          <a href="candidate-passport.html">Candidate Passport</a>
+          <a href="student-auth.html">Logout</a>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <main class="dashboard-page">
+    <div class="dashboard-shell">
+      <aside class="sidebar reveal">
+        <div class="sidebar-user">
+          <div class="avatar" id="sidebarAvatar">GA</div>
+          <div>
+            <h2 id="sidebarName">جمال أحمد</h2>
+            <p id="sidebarTrack">Data Analysis Track</p>
+          </div>
+        </div>
+
+        <div class="sidebar-note">
+          <strong>أنت هنا الآن</strong>
+          <p id="sidebarNoteCopy">خلصت التحليل. الخطوة الأهم دلوقتي هي تقوية مهارة واحدة ثم التقديم على فرصة مناسبة.</p>
+        </div>
+
+        <nav class="sidebar-nav">
+          <a class="active" href="student-dashboard.html">Dashboard</a>
+          <a href="learning-path.html">Learning Path</a>
+          <a href="smart-jobs.html">Smart Jobs</a>
+          <a href="talent-dna.html">Talent DNA</a>
+          <a href="candidate-passport.html">Candidate Passport</a>
+        </nav>
+      </aside>
+
+      <section class="main-content">
+        <section class="hero-card reveal">
+          <div class="hero-copy">
+            <span class="section-tag" id="welcomeTag">Welcome Back</span>
+            <h1 id="welcomeTitle">أهلاً يا جمال</h1>
+            <p id="welcomeCopy">أنت دلوقتي في منتصف الرحلة. المطلوب منك واضح: كمّل مهارة أساسية، حدّث بروفايلك، ثم قدّم على الفرص المناسبة.</p>
+          </div>
+
+          <div class="hero-actions">
+            <a class="primary-btn" href="talent-dna.html" id="heroPrimaryAction">افتح Talent DNA</a>
+            <a class="ghost-btn" href="smart-jobs.html">شاهد الوظائف المناسبة</a>
+          </div>
+        </section>
+
+        <section class="journey-guide reveal">
+          <article class="journey-step is-done">
+            <span>1</span>
+            <strong>Discover Path</strong>
+            <p>عرفت مجالك وطلعت Talent DNA واضحة.</p>
+          </article>
+          <article class="journey-step is-active">
+            <span>2</span>
+            <strong>Build Skills</strong>
+            <p id="journeyActiveCopy">دلوقتي ركز على المهارة اللي هترفع فرصك أسرع.</p>
+          </article>
+          <article class="journey-step">
+            <span>3</span>
+            <strong>Apply</strong>
+            <p>بعد الخطوة الجاية هتبقى جاهز أكثر للتقديم.</p>
+          </article>
+        </section>
+
+        <section class="snapshot-grid reveal">
+          <article class="snapshot-card snapshot-card-wide">
+            <div class="card-head">
+              <div>
+                <span class="section-tag">Talent Snapshot</span>
+                <h2 id="snapshotTitle">أنت مناسب لـ Data Analysis</h2>
+              </div>
+              <span class="match-pill" id="snapshotMatch">82%</span>
+            </div>
+            <p id="snapshotCopy">المسار الأقرب لك يعتمد على التحليل، حل المشكلات، وتحويل البيانات إلى قرارات.</p>
+            <div class="progress-box">
+              <div class="progress-head">
+                <strong>Journey Progress</strong>
+                <span id="journeyProgressCopy">60%</span>
+              </div>
+              <div class="progress-track large"><span id="journeyProgressBar" style="width:60%"></span></div>
+            </div>
+          </article>
+
+          <article class="snapshot-card">
+            <span class="section-tag">Next Best Step</span>
+            <strong id="nextStepTitle">تعلم Python</strong>
+            <p id="nextStepCopy">دي المهارة اللي هتزود فرص قبولك مباشرة في الوظائف الأقرب لك.</p>
+            <a class="primary-btn" href="talent-dna.html" id="nextStepAction">راجع النتيجة أولًا</a>
+          </article>
+
+          <article class="snapshot-card">
+            <span class="section-tag">XP & Level</span>
+            <strong id="levelBadge">Level 2 - Explorer</strong>
+            <div class="progress-box">
+              <div class="progress-head">
+                <strong>XP Progress</strong>
+                <span id="xpProgressCopy">620 / 1000</span>
+              </div>
+              <div class="progress-track"><span id="xpProgressBar" style="width:62%"></span></div>
+            </div>
+          </article>
+        </section>
+
+        <section class="focus-grid reveal">
+          <article class="panel-card">
+            <div class="card-head">
+              <div>
+                <h3>Top Skills</h3>
+                <p>المهارات الحالية اللي معتمدة في بروفايلك</p>
+              </div>
+            </div>
+            <div class="skill-list" id="topSkillsList"></div>
+          </article>
+
+          <article class="panel-card">
+            <div class="card-head">
+              <div>
+                <h3>Skill Gaps</h3>
+                <p>دي الحاجات اللي لو طورتها هترفع فرصك</p>
+              </div>
+            </div>
+            <div class="gap-list" id="skillGapsList"></div>
+          </article>
+
+          <article class="panel-card">
+            <div class="card-head">
+              <div>
+                <h3>Quick Actions</h3>
+                <p>كل خطوة هنا واضحة ومباشرة</p>
+              </div>
+            </div>
+            <div class="action-list">
+              <a class="action-card" href="talent-dna.html">
+                <strong>افتح Talent DNA</strong>
+                <span>راجع نتيجتك والخطوة التالية بوضوح</span>
+              </a>
+              <a class="action-card" href="learning-path.html">
+                <strong>ابدأ خطة التعلم</strong>
+                <span>حوّل النتيجة إلى مهارة عملية واضحة</span>
+              </a>
+              <a class="action-card" href="candidate-passport.html">
+                <strong>افتح Passport</strong>
+                <span>شاهد النسخة النهائية الجاهزة للمشاركة</span>
+              </a>
+            </div>
+          </article>
+        </section>
+
+        <section class="analytics-grid reveal">
+          <article class="panel-card">
+            <div class="card-head">
+              <div>
+                <h3>Growth Timeline</h3>
+                <p>ملخص سريع لرحلتك الحالية</p>
+              </div>
+            </div>
+            <div class="timeline-chart" id="studentGrowthChart"></div>
+          </article>
+
+          <article class="panel-card">
+            <div class="card-head">
+              <div>
+                <h3>Achievements</h3>
+                <p>إنجازات صغيرة تخليك حاسس إنك بتتقدم</p>
+              </div>
+            </div>
+            <div class="badge-summary" id="studentBadgeSummary"></div>
+          </article>
+        </section>
+
+        <section class="content-grid reveal">
+          <article class="panel-card" id="projects">
+            <div class="card-head">
+              <div>
+                <h3>Projects</h3>
+                <p>المشاريع اللي بتثبت شغلك قدام الشركات</p>
+              </div>
+              <a class="ghost-btn" href="candidate-passport.html">View Passport</a>
+            </div>
+            <div class="projects-grid" id="projectsGrid"></div>
+          </article>
+
+          <article class="panel-card">
+            <div class="card-head">
+              <div>
+                <h3>Jobs Snapshot</h3>
+                <p>وضعك الحالي في الفرص والتقديمات</p>
+              </div>
+            </div>
+            <div class="jobs-stats" id="jobsStats"></div>
+          </article>
+        </section>
+      </section>
+
+      <aside class="quick-panel">
+        <article class="panel-card reveal">
+          <div class="card-head">
+            <div>
+              <h3>Today Focus</h3>
+              <p>لو هتعمل حاجة واحدة اليوم</p>
+            </div>
+            <span class="mini-badge">Focus</span>
+          </div>
+          <div class="focus-box">
+            <strong id="todayFocusTitle">كمّل Python Basics</strong>
+            <p id="todayFocusCopy">لأنها أسرع خطوة ترفع الـ match وتجهزك للتقديم.</p>
+          </div>
+        </article>
+
+        <article class="panel-card reveal" id="updates">
+          <div class="card-head">
+            <div>
+              <h3>Updates</h3>
+              <p>كل التحديثات المهمة في مكان واحد</p>
+            </div>
+            <span class="mini-badge">Live</span>
+          </div>
+          <div class="updates-list" id="studentUpdatesList"></div>
+        </article>
+      </aside>
+    </div>
+  </main>
+
+  <div class="notification-center">
+    <button class="notification-fab" id="studentNotificationFab" type="button" aria-label="فتح مركز الإشعارات">
+      <span>🔔</span>
+      <strong id="studentNotificationCount">0</strong>
+    </button>
+    <div class="notification-panel hidden" id="studentNotificationPanel">
+      <div class="notification-panel-head">
+        <strong>Notification Center</strong>
+        <button class="notification-clear" id="studentMarkAllRead" type="button">Mark all read</button>
+      </div>
+      <div class="notification-feed" id="studentNotificationFeed"></div>
+    </div>
+  </div>
+
+  <div class="toast" id="studentDashboardToast"></div>
+
+  <script src="student-dashboard.js"></script>
+</body>
+</html>
